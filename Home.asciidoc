@@ -1,5 +1,6 @@
 # Estudio del Arduino Mega 2560 (microcontrolador, interrupciones, e/s digital, pwm, uarts, IIc) y el  cableado entre el resto de dispositivos.
 ___ 
+
 ## Estudio inicial.
 
 Para comenzar con el estudio del arduino Mega 2560, partiré de la observación de este, distinguiendo las distintas partes que tiene. Tras haber identificado cada una de sus partes realizaré un estudio acerca del funcionamiento de cada una de ellas.
@@ -59,9 +60,10 @@ Pines para interrupciones.
 ----
 
 
-Para que el arduino funcione hemos de alimentarlo dentro del rango requerido. 
+Para que el arduino funcione hemos de alimentarlo dentro del rango requerido. Si la fuente de voltaje que disponemos para alimentar el arduino es mayor a la que es capaz de asimilar, se recurrirá a divisores de corriente.
+
 Como se puede observar, el arduino tiene una corriente máxima pequeña, así que en el caso de requerir más corriente para el funcionamiento de un dispositivo externo, se puede recurrir a un transistor o a un relé. 
-Por el contrario, si la fuente de voltaje es mayor a la que el arduino es capaz de asimilar, se recurrirá a divisores de corriente.
+
 
 ___ 
 
@@ -86,9 +88,9 @@ La diferencia entre los pines de salidas y los pines PWM es que mientras las sal
 
 ----
 
-3. *Memoria flash*: 256 KB -- > Aquí se guarda el programa el sketch que se carga desde el IDE.
+3.*Memoria flash*: 256 KB -- > Aquí se guarda el programa el sketch que se carga desde el IDE.
 
-4. *SRAM*: 8 KB -- > Almacena las variables y datos temporales que el programa ejecuta.
+4.*SRAM*: 8 KB -- > Almacena las variables y datos temporales que el programa ejecuta.
 
 5.*EEPROM*: 4 KB --> Los datos se conservan al apagar el Arduino, y se pueden modificar en cualquier momento.
 
@@ -189,6 +191,18 @@ EEPROM: 4 KB --> Los datos se conservan al apagar el Arduino, y se pueden modif
 Velocidad de reloj: 16 MHz --> es la velocidad a la que funciona el reloj del microprocesador.
 16 millones de ciclo por segundo. Es rápido para las tareas de control que realizaremos en clase, pero lento en comparación con un microprocesador de un ordenador actual.  Podriamos medir el tiempo de la gestión de tareas que hemos de realizar con diferentes cálculos, pero no será necesario ya que para las tareas de control que se realizarán en el aula 16MHz es suficiente.
 
+___
+
+# Bibliografía
+
+https://lab.bricogeek.com/tutorial/guia-de-modelos-arduino-y-sus-caracteristicas/arduino-mega-2560
+
+
+https://store.arduino.cc/en-es/products/arduino-mega-2560-rev3
+
+https://www.arduino.cc/
+
+https://www.arduino.cc/reference/es/
 
 
 
