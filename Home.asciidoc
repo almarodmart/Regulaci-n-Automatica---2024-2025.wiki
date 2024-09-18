@@ -22,7 +22,7 @@ Tensión de entrada recomendada: 7-12V
 
 Límite de entrada: 6-20V
 
-54 entradas y salidas digitales 👍 
+54 entradas y salidas digitales :
 
 				* 15 PWM
 
