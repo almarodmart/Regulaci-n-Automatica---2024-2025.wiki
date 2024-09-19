@@ -10,7 +10,6 @@ Para el estudio recurriré al pinout del arduino Mega 2560, y a su datasheet.
 
 ![image](https://github.com/user-attachments/assets/05bbc591-64b4-4776-8abf-1e0d4af845be)
 
-![image](https://github.com/user-attachments/assets/f01b59ea-c69c-4ace-880f-8a3e9511d74d)
 
 En ellas se identifican como partes principales del arduino Mega2560, y características de estos: 
 ----
