@@ -1,14 +1,14 @@
-HITO 0 
+# HITO 0 
 
-SESIÓN 1 - Jueves 12/09
+### SESIÓN 1 - Jueves 12/09
 
 Hemos llevado a cabo la creación de la página grupal Home, en la que hemos escrito la distribución de las tareas de cada uno. Mi responsabilidad es llevar al día la wiki del Github del grupo, ya que se me ha asignado la tarea de ser la secretaria. Además hemos fijado unas normas para el grupo y hemos creado un grupo de WhatsApp para mantener el contacto de una manera más fácil.
 
 
 
-HITO 1
+# HITO 1
 
-SESIÓN 1 - Jueves, 12/09
+### SESIÓN 1 - Jueves, 12/09
 
 En clase
 
@@ -18,11 +18,11 @@ En casa
 
 A partir de una investigación exhaustiva del Arduino Mega 2560, en las páginas que se exponen en la bibliografía de mi página en GitHub : [Estudio del Arduino Mega 2560](https://github.com/almarodmart/Regulaci-n-Automatica---2024-2025/wiki/HITO-1-%E2%80%90-TAREA-1-%E2%80%90-Estudio-del-Arduino-Mega-2560)
 
-SESIÓN 2 - Martes, 17/09
+### SESIÓN 2 - Martes, 17/09
 
 Nos hemos reunido en grupos de varias personas para llevar a cabo un debate acerca de la tarea que teníamos encomendada, en mi caso fue la del Arduino Mega 2560, tras esto elegimos un experto en el tema que debatirá en la siguiente case acerca del tema.
 
-SESIÓN 3 - Jueves, 19/09
+### SESIÓN 3 - Jueves, 19/09
 
 En clase 
 
@@ -33,9 +33,11 @@ En casa
 
 He realizado un video explicativo, para transmitir mi conocimiento a los compañeros del Arduino Mega 2560
 
-SESIÓN 4 - Martes, 24/09
+### SESIÓN 4 
 
-Día 1 - Martes, 01/10
+- Martes, 24/09
+
+**Día 1 **- Martes, 01/10
 
 En clase
 
@@ -50,7 +52,7 @@ En casa
 
 Tras realizar el modelaje en Simulink he grabado un video explicándolo en profundidad.
 
-Día 2 - Jueves, 03/10
+**Día 2** - Jueves, 03/10
 
 En clase
 
@@ -59,6 +61,6 @@ La clase ha sido dedicada a resolver dudas en Simulink del modelaje que hemos di
 En casa
 
 
-Día 3 -  Martes, 08/10
+**Día 3** -  Martes, 08/10
 
 
