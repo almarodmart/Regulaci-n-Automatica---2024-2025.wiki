@@ -14,11 +14,11 @@ Hemos llevado a cabo la creación de la página grupal Home, en la que hemos esc
 
 _Jueves, 12/09_
 
-En clase
+> En clase
 
 Hemos llevado una repartición de las tareas que se propone para realizar en casa: a mí me ha tocado realizar el Estudio del Arduino Mega 2560.
 
-En casa
+> En casa
 
 A partir de una investigación exhaustiva del Arduino Mega 2560, en las páginas que se exponen en la bibliografía de mi página en GitHub : [Estudio del Arduino Mega 2560](https://github.com/almarodmart/Regulaci-n-Automatica---2024-2025/wiki/HITO-1-%E2%80%90-TAREA-1-%E2%80%90-Estudio-del-Arduino-Mega-2560)
 
