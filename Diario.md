@@ -39,16 +39,26 @@ Día 1 - Martes, 01/10
 
 En clase
 
+La clase la hemos dedicado a simular una por una las siguientes tareas:
+1. Modelo de señalización con leds: (entrada num 1_15 codificando intermitencia+RGB)
+2.  Modelo  de movimiento de motores: (entrada num [+-255izq, +-255dcha]) hay que indicar dirección adelante/atras y rueda izqd/dcha.
+
+Entre los integrantes de mi grupo hemos repartido las tareas encomendadas para realizar en casa, yo debo hacer :  Modelo de sensores de distancia y de la batería. 
 
 
+En casa
+
+Tras realizar el modelaje en Simulink he grabado un video explicándolo en profundidad.
 
 Día 2 - Jueves, 03/10
 
 En clase
 
-La clase ha sido dedicada a resolver dudas en Simulink del modelaje simulado.
+La clase ha sido dedicada a resolver dudas en Simulink del modelaje que hemos diseñado para nuestro Piero, sobre todo a la tarea de sensores.
 
 En casa
 
 
 Día 3 -  Martes, 08/10
+
+
