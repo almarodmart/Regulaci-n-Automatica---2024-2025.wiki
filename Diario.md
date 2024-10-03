@@ -44,9 +44,9 @@ He realizado un video explicativo, para transmitir mi conocimiento a los compañ
 
 _Martes, 24/09_
 
-**Día 1** -
+**Día 1**
 
-_ Martes, 01/10_
+_Martes, 01/10_
 
 En clase
 
