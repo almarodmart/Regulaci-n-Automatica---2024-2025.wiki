@@ -1,6 +1,6 @@
 # HITO 0 
 
-### SESIÓN 1 -** Jueves 12/09**
+### SESIÓN 1 - Jueves 12/09
 
 Hemos llevado a cabo la creación de la página grupal Home, en la que hemos escrito la distribución de las tareas de cada uno. Mi responsabilidad es llevar al día la wiki del Github del grupo, ya que se me ha asignado la tarea de ser la secretaria. Además hemos fijado unas normas para el grupo y hemos creado un grupo de WhatsApp para mantener el contacto de una manera más fácil.
 
