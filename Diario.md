@@ -20,9 +20,15 @@ A partir de una investigación exhaustiva del Arduino Mega 2560, en las páginas
 
 SESIÓN 2 - Martes, 17/09
 
+Nos hemos reunido en grupos de varias personas para llevar a cabo un debate acerca de la tarea que teníamos encomendada, en mi caso fue la del Arduino Mega 2560, tras esto elegimos un experto en el tema que debatirá en la siguiente case acerca del tema.
+
 SESIÓN 3 - Jueves, 19/09
 
+Los expertos en el tema han debatido y han llegado a la conclusión de cada uno de los temas.
+Además he entregado la tarea que había en el campus virtual de entregar el certificado del curso en Simulink que previamente había realizado.
+
 SESIÓN 4 - Martes, 24/09
+
 
 
 Día 1 - Martes, 01/10
