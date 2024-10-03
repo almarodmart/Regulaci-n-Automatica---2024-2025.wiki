@@ -8,4 +8,4 @@
 https://github.com/almarodmart/Regulaci-n-Automatica---2024-2025/wiki/HITO-1-%E2%80%90-TAREA-1-%E2%80%90-Estudio-del-Arduino-Mega-2560[Estudio del Arduino Mega 2560]
 
 certificado de simulink 
-image::file:///C:/Users/Usuario_UMA/Downloads/certificatealma.pdf[Certificado simulink]
+![image](https://github.com/user-attachments/assets/d73733e1-8ccc-42e9-a98a-8157a91e39b3)
