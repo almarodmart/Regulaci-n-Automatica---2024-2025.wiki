@@ -31,12 +31,12 @@ Nos hemos reunido en grupos de varias personas para llevar a cabo un debate acer
 ### SESIÓN 3
 _Jueves, 19/09_
 
-En clase 
+> En clase 
 
 Los expertos en el tema han debatido y han llegado a la conclusión de cada uno de los temas.
 Además he entregado la tarea que había en el campus virtual de entregar el certificado del curso en Simulink que previamente había realizado.
 
-En casa
+> En casa
 
 He realizado un video explicativo, para transmitir mi conocimiento a los compañeros del Arduino Mega 2560
 
@@ -48,7 +48,7 @@ _Martes, 24/09_
 
 _Martes, 01/10_
 
-En clase
+> En clase
 
 La clase la hemos dedicado a simular una por una las siguientes tareas:
 1. Modelo de señalización con leds: (entrada num 1_15 codificando intermitencia+RGB)
@@ -57,7 +57,7 @@ La clase la hemos dedicado a simular una por una las siguientes tareas:
 Entre los integrantes de mi grupo hemos repartido las tareas encomendadas para realizar en casa, yo debo hacer :  Modelo de sensores de distancia y de la batería. 
 
 
-En casa
+> En casa
 
 Tras realizar el modelaje en Simulink he grabado un video explicándolo en profundidad.
 
@@ -65,11 +65,12 @@ Tras realizar el modelaje en Simulink he grabado un video explicándolo en profu
 
 _Jueves, 03/10_
 
-En clase
+> En clase
 
 La clase ha sido dedicada a resolver dudas en Simulink del modelaje que hemos diseñado para nuestro Piero, sobre todo a la tarea de sensores.
 
-En casa
+
+> En casa
 
 
 **Día 3** 
