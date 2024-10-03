@@ -1,6 +1,7 @@
 # HITO 0 
 
-### SESIÓN 1 - Jueves 12/09
+### SESIÓN 1  
+_Jueves 12/09_
 
 Hemos llevado a cabo la creación de la página grupal Home, en la que hemos escrito la distribución de las tareas de cada uno. Mi responsabilidad es llevar al día la wiki del Github del grupo, ya que se me ha asignado la tarea de ser la secretaria. Además hemos fijado unas normas para el grupo y hemos creado un grupo de WhatsApp para mantener el contacto de una manera más fácil.
 
@@ -8,7 +9,8 @@ Hemos llevado a cabo la creación de la página grupal Home, en la que hemos esc
 
 # HITO 1
 
-### SESIÓN 1 - Jueves, 12/09
+### SESIÓN 1 
+_Jueves, 12/09_
 
 En clase
 
@@ -18,11 +20,13 @@ En casa
 
 A partir de una investigación exhaustiva del Arduino Mega 2560, en las páginas que se exponen en la bibliografía de mi página en GitHub : [Estudio del Arduino Mega 2560](https://github.com/almarodmart/Regulaci-n-Automatica---2024-2025/wiki/HITO-1-%E2%80%90-TAREA-1-%E2%80%90-Estudio-del-Arduino-Mega-2560)
 
-### SESIÓN 2 - Martes, 17/09
+### SESIÓN 2
+_Martes, 17/09_
 
 Nos hemos reunido en grupos de varias personas para llevar a cabo un debate acerca de la tarea que teníamos encomendada, en mi caso fue la del Arduino Mega 2560, tras esto elegimos un experto en el tema que debatirá en la siguiente case acerca del tema.
 
-### SESIÓN 3 - Jueves, 19/09
+### SESIÓN 3
+_Jueves, 19/09_
 
 En clase 
 
@@ -35,9 +39,9 @@ He realizado un video explicativo, para transmitir mi conocimiento a los compañ
 
 ### SESIÓN 4 
 
-Martes, 24/09
+_Martes, 24/09_
 
-**Día 1**- Martes, 01/10
+**Día 1** -_ Martes, 01/10_
 
 En clase
 
