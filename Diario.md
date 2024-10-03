@@ -44,7 +44,9 @@ He realizado un video explicativo, para transmitir mi conocimiento a los compañ
 
 _Martes, 24/09_
 
-**Día 1** -_ Martes, 01/10_
+**Día 1** -
+
+_ Martes, 01/10_
 
 En clase
 
@@ -59,7 +61,9 @@ En casa
 
 Tras realizar el modelaje en Simulink he grabado un video explicándolo en profundidad.
 
-**Día 2** - Jueves, 03/10
+**Día 2** 
+
+_Jueves, 03/10_
 
 En clase
 
@@ -68,6 +72,8 @@ La clase ha sido dedicada a resolver dudas en Simulink del modelaje que hemos di
 En casa
 
 
-**Día 3** -  Martes, 08/10
+**Día 3** 
+
+_Martes, 08/10_
 
 
