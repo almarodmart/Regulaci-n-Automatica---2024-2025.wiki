@@ -24,15 +24,31 @@ Nos hemos reunido en grupos de varias personas para llevar a cabo un debate acer
 
 SESIÓN 3 - Jueves, 19/09
 
+En clase 
+
 Los expertos en el tema han debatido y han llegado a la conclusión de cada uno de los temas.
 Además he entregado la tarea que había en el campus virtual de entregar el certificado del curso en Simulink que previamente había realizado.
 
+En casa
+
+He realizado un video explicativo, para transmitir mi conocimiento a los compañeros del Arduino Mega 2560
+
 SESIÓN 4 - Martes, 24/09
-
-
 
 Día 1 - Martes, 01/10
 
+En clase
+
+
+
+
 Día 2 - Jueves, 03/10
 
-Día 3 -
+En clase
+
+La clase ha sido dedicada a resolver dudas en Simulink del modelaje simulado.
+
+En casa
+
+
+Día 3 -  Martes, 08/10
