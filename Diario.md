@@ -35,9 +35,9 @@ He realizado un video explicativo, para transmitir mi conocimiento a los compañ
 
 ### SESIÓN 4 
 
-- Martes, 24/09
+Martes, 24/09
 
-**Día 1 **- Martes, 01/10
+**Día 1**- Martes, 01/10
 
 En clase
 
