@@ -24,7 +24,6 @@ SESIÓN 3 - Jueves, 19/09
 
 SESIÓN 4 - Martes, 24/09
 
-- Jueves no lectivo
 
 Día 1 - Martes, 01/10
 
