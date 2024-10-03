@@ -1,0 +1,1 @@
+Pertenezco al grupo 15 : https://github.com/Escuela-de-Ingenierias-Industriales/ra24pierogrupal-ra2024grupo15
