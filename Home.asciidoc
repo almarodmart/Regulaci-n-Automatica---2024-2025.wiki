@@ -6,5 +6,6 @@
 ### HITO 1
 
 https://github.com/almarodmart/Regulaci-n-Automatica---2024-2025/wiki/HITO-1-%E2%80%90-TAREA-1-%E2%80%90-Estudio-del-Arduino-Mega-2560[Estudio del Arduino Mega 2560]
+https://github.com/almarodmart/Regulaci-n-Automatica---2024-2025/wiki/HITO-1-%E2%80%90-TAREA-2-:-VIDEO-EXPLICATIVO-ARDUINOMEGA2560[Video Explicativo Arduino Mega 2560]
 
 certificado de simulink
