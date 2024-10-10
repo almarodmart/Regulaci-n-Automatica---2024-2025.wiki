@@ -77,4 +77,9 @@ La clase ha sido dedicada a resolver dudas en Simulink del modelaje que hemos di
 
 _Martes, 08/10_
 
+La primera parte se dedicó a la corrección de los códigos en matlab de los estudiantes.
+La segunda parte de la clase implementamos el código de los sensores.
 
+_Jueves, 10/10_
+
+Hemos dedicado la clase a verificar si los programas funcionan en los pieros del laboratorio.
